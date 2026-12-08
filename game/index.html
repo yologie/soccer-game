@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Final Menit 90 — game sepak bola arcade: Raka, striker Garuda FC, harus mencetak gol kemenangan di tambahan waktu final piala.">
+<title>Final Menit 90 — Garuda FC vs Macan FC</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #101623; }
+  #wrap { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; }
+  #game {
+    display: block;
+    width: min(100vw, 177.78vh); /* keep the 1280x720 frame, letterboxed */
+    height: min(100vh, 56.25vw);
+    touch-action: none;
+    cursor: crosshair;
+    background: #2f9e44;
+  }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" aria-label="Final Menit 90: mainkan Raka, striker Garuda FC, dan cetak gol kemenangan di tambahan waktu"></canvas>
+</div>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
